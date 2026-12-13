@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://susvanhus.github.io/Lakucraft/sitemap.xml
+Sitemap: https://lakucraft.github.io/sitemap.xml
