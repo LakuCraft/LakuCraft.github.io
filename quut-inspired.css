@@ -73,6 +73,7 @@ a { color: inherit; }
 
 .topbar nav a:hover, .topbar nav a[aria-current="page"] { color: #69caff; }
 .topbar nav .nav-discord span { color: #69caff; }
+a:focus-visible, button:focus-visible { outline: 3px solid #69caff; outline-offset: 3px; }
 
 .hero {
   position: relative;
