@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="fi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#102a1c">
+  <title>LakuCraft - Minecraft-yhteisö</title>
+  <meta name="description" content="LakuCraft on kotimainen Minecraft-yhteisö seikkailuun, rakentamiseen ja uusiin kavereihin.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght:wght@400;600;700;800&family=Russo+One&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="LakuCraft etusivu">
+      <span class="brand-mark">LC</span>
+      <span>LakuCraft</span>
+    </a>
+    <nav class="nav-links" aria-label="Päävalikko">
+      <a href="#about">Tietoa</a>
+      <a href="#join">Liity mukaan</a>
+      <a href="#rules">Säännöt</a>
+    </nav>
+    <a class="nav-button" href="#join">Liity</a>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-grid" aria-hidden="true"></div>
+      <div class="floating-block block-one" aria-hidden="true"></div>
+      <div class="floating-block block-two" aria-hidden="true"></div>
+
+      <div class="hero-content">
+        <p class="eyebrow"><span></span> Kotimainen Minecraft-yhteisö</p>
+        <h1>Rakenna.<br><em>Seikkaile.</em><br>Ole osa yhteisöä.</h1>
+        <p class="hero-text">LakuCraftissa jokainen rakentaja löytää paikkansa. Aloita oma seikkailusi ja tapa uusia kavereita.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#join">Liity yhteisöön <span>→</span></a>
+          <a class="button button-secondary" href="#about">Tutustu meihin</a>
+        </div>
+      </div>
+
+      <div class="hero-art" aria-label="Pixel-tyylinen LakuCraft-maailma">
+        <div class="sun"></div>
+        <div class="cloud cloud-one"></div>
+        <div class="cloud cloud-two"></div>
+        <div class="island">
+          <div class="tree tree-one"><i></i><b></b></div>
+          <div class="tree tree-two"><i></i><b></b></div>
+          <div class="house">
+            <div class="roof"></div>
+            <div class="wall"><span class="window"></span><span class="door"></span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="features" id="about">
+      <article>
+        <span class="feature-number">01</span>
+        <div class="feature-icon">⌂</div>
+        <h2>Rakenna vapaasti</h2>
+        <p>Muuta unelmasi maailmaksi rakentamalla koteja, kaupunkeja ja upeita maamerkkejä.</p>
+      </article>
+      <article>
+        <span class="feature-number">02</span>
+        <div class="feature-icon">⚔</div>
+        <h2>Seikkaile yhdessä</h2>
+        <p>Lähde tutkimaan maailmaa kavereiden kanssa ja osallistu yhteisiin projekteihin.</p>
+      </article>
+      <article>
+        <span class="feature-number">03</span>
+        <div class="feature-icon">♥</div>
+        <h2>Hyvä yhteisö</h2>
+        <p>Ystävällinen ilmapiiri, toimivat säännöt ja yhteinen ilo pelaamisesta.</p>
+      </article>
+    </section>
+
+    <section class="join-section" id="join">
+      <div>
+        <p class="eyebrow dark"><span></span> Liity mukaan</p>
+        <h2>Seikkailusi alkaa tästä.</h2>
+      </div>
+      <div class="join-card">
+        <div>
+          <p class="join-label">Pelipalvelin</p>
+          <code id="server-address">Tulossa pian</code>
+        </div>
+        <button class="copy-button" id="copy-address" type="button" disabled>Kopioi</button>
+      </div>
+      <a class="button discord-button" id="discord-link" href="#">Tule Discordiin <span>↗</span></a>
+    </section>
+
+    <section class="rules" id="rules">
+      <h2>Hyvät säännöt.</h2>
+      <p>Kunnioita muita pelaajia, älä huijaa ja pidä yhteisön ilmapiiri ystävällisenä.</p>
+    </section>
+  </main>
+
+  <footer>
+    <a class="brand footer-brand" href="#top"><span class="brand-mark">LC</span><span>LakuCraft</span></a>
+    <p>© <span id="year"></span> LakuCraft</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
