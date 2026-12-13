@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="fi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#050d15">
+  <meta name="description" content="LakuCraftin Minecraft-palvelimen osoite, vaadittu versio, liittymisohjeet ja usein kysytyt kysymykset.">
+  <link rel="canonical" href="https://susvanhus.github.io/Lakucraft/info.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="LakuCraft">
+  <meta property="og:title" content="LakuCraftin palvelintiedot ja UKK">
+  <meta property="og:description" content="Tarkista LakuCraftin palvelintiedot, liittymisohjeet ja usein kysytyt kysymykset.">
+  <meta property="og:url" content="https://susvanhus.github.io/Lakucraft/info.html">
+  <meta property="og:image" content="https://susvanhus.github.io/Lakucraft/assets/server-icon.png">
+  <meta name="twitter:card" content="summary">
+  <title>Info — LakuCraft</title>
+  <link rel="icon" type="image/png" href="assets/server-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="quut-inspired.css">
+</head>
+<body class="inner-page">
+  <header class="topbar">
+    <a class="brand" href="index.html" aria-label="LakuCraft etusivu">
+      <img src="assets/server-icon.png" alt="" width="42" height="42">
+      <span>LAKU<span class="brand-light">CRAFT</span></span>
+    </a>
+    <nav aria-label="Päänavigaatio">
+      <a href="index.html">Koti</a>
+      <a href="yhteiso.html">Yhteisö</a>
+      <a class="nav-discord" href="https://discord.gg/cD8DBC7NC" target="_blank" rel="noopener noreferrer">Discord <span aria-hidden="true">↗</span></a>
+      <a href="info.html" aria-current="page">Info</a>
+      <a href="saannot.html">Säännöt</a>
+    </nav>
+  </header>
+
+  <main class="standalone-page info-page">
+    <section class="info-intro">
+      <div class="info-intro-content">
+        <img src="assets/server-icon.png" alt="" width="76" height="76">
+        <div>
+          <p class="eyebrow">LAKUCRAFTIN PALVELIN</p>
+          <h1 class="page-title">Info</h1>
+          <p>Palvelimen tiedot ja vastaukset yleisimpiin kysymyksiin.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="info-section" aria-labelledby="server-info-heading">
+      <div class="info-heading">
+        <p class="eyebrow">LIITY PELAAMAAN</p>
+        <h2 id="server-info-heading">Palvelimen tiedot</h2>
+      </div>
+      <div class="server-card info-server-card">
+        <div class="server-card-top">
+          <div class="server-identity">
+            <img src="assets/server-icon.png" alt="" width="56" height="56">
+            <div><strong>LakuCraft</strong><span>Minecraft-palvelin</span></div>
+          </div>
+          <span class="status-pill status-checking" id="server-status"><i></i><span id="server-status-badge">Haetaan tilaa…</span></span>
+        </div>
+        <div class="server-stats" aria-label="Palvelimen tila">
+          <div><span>Palvelimen tila</span><strong id="server-status-text">Tarkistetaan…</strong></div>
+          <div><span>Pelaajia</span><strong id="player-count">—</strong></div>
+          <div><span>Vaadittu versio</span><strong id="server-version">1.21.11+</strong></div>
+        </div>
+        <div class="info-addresses">
+          <div>
+            <span class="address-label">JAVA-IP</span>
+            <div class="address-row">
+              <code id="server-address">Ladataan osoitetta…</code>
+              <button id="copy-address" type="button" disabled aria-label="Kopioi Java-palvelimen IP-osoite">Kopioi</button>
+            </div>
+          </div>
+          <div>
+            <span class="address-label">BEDROCK-IP</span>
+            <div class="address-row">
+              <code id="bedrock-address">Ladataan osoitetta…</code>
+              <button id="copy-bedrock-address" type="button" disabled aria-label="Kopioi Bedrock-palvelimen IP-osoite">Kopioi</button>
+            </div>
+            <p class="address-note" id="bedrock-port">Porttitieto julkaistaan myöhemmin.</p>
+          </div>
+        </div>
+        <p class="visually-hidden" id="address-note">Kopioi palvelimen osoite.</p>
+        <a class="button button-primary info-join-link" href="liity.html">Liittymisohjeet <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+
+    <section class="info-section info-faq" aria-labelledby="faq-heading">
+      <div class="info-heading">
+        <p class="eyebrow">APUA ALKUUN</p>
+        <h2 id="faq-heading">Usein kysyttyä</h2>
+      </div>
+      <details>
+        <summary>Miten liityn palvelimelle?</summary>
+        <p>Avaa liittymissivu, kopioi palvelimen osoite ja lisää se Minecraftin moninpelivalikkoon. <a href="liity.html">Katso liittymisohjeet.</a></p>
+      </details>
+      <details>
+        <summary>Mikä Minecraft-versio toimii?</summary>
+        <p>Palvelimelle pääsy edellyttää versiota <strong id="faq-server-version">1.21.11+</strong>. Tarkista tarvittaessa myös palvelimen ajantasaiset tiedot tältä sivulta.</p>
+      </details>
+      <details>
+        <summary>Voinko liittyä Bedrockilla?</summary>
+        <p id="bedrock-faq-answer">Bedrock käyttää samaa palvelinosoitetta. Porttitieto julkaistaan myöhemmin.</p>
+      </details>
+      <details>
+        <summary>Onko voicechat pakollinen?</summary>
+        <p>Ei. Voicechat on vapaaehtoinen. Lisätiedot ja latauslinkki löytyvät <a href="liity.html#voicechat">liittymissivulta</a>.</p>
+      </details>
+      <details>
+        <summary>Mistä saan apua tai yhteyden ylläpitoon?</summary>
+        <p>Liity <a href="https://discord.gg/cD8DBC7NC" target="_blank" rel="noopener noreferrer">LakuCraftin Discordiin</a>, niin voit kysyä apua yhteisöltä ja ylläpidolta.</p>
+      </details>
+      <details>
+        <summary>Mistä löydän säännöt?</summary>
+        <p><a href="saannot.html">LakuCraftin palvelimen ja Discordin säännöt</a> löytyvät omalta sivultaan.</p>
+      </details>
+    </section>
+
+    <section class="info-staff">
+      <div>
+        <p class="eyebrow">LAKUCRAFTIN YLLÄPITO</p>
+        <h2>Keitä me olemme?</h2>
+        <p>Tutustu ylläpitotiimiin ja katso heidän Minecraft-skininsä yhteisösivulta.</p>
+      </div>
+      <a class="button button-primary" href="yhteiso.html#yllapito">Katso ylläpitotiimi <span aria-hidden="true">↗</span></a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-layout">
+      <a class="footer-brand" href="index.html">LAKUCRAFT</a>
+      <nav class="footer-column" aria-label="Linkkejä">
+        <h2>Linkkejä</h2>
+        <a href="info.html">Info</a>
+        <a href="yhteiso.html">Yhteisö</a>
+        <a href="https://discord.gg/cD8DBC7NC" target="_blank" rel="noopener noreferrer">Discord <span aria-hidden="true">↗</span></a>
+      </nav>
+      <nav class="footer-column" aria-label="Sivut">
+        <h2>Sivut</h2>
+        <a href="liity.html">Liity peliin</a>
+        <a href="saannot.html">Säännöt</a>
+        <a href="yhteiso.html#yllapito">Ylläpito</a>
+      </nav>
+    </div>
+    <div class="footer-bottom"><span>© <span id="year"></span> LakuCraft. Kaikki oikeudet pidätetään.</span><span>Minecraft-yhteisö, jossa seikkailut syntyvät yhdessä.</span></div>
+  </footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="config.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

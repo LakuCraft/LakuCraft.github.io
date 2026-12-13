@@ -1,108 +1,203 @@
 <!doctype html>
 <html lang="fi">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#102a1c">
-  <title>LakuCraft - Minecraft-yhteisö</title>
-  <meta name="description" content="LakuCraft on kotimainen Minecraft-yhteisö seikkailuun, rakentamiseen ja uusiin kavereihin.">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#050d15">
+  <meta name="description" content="LakuCraft on suomalainen Minecraft-palvelin ja yhteisö. Tutustu palvelimeen ja liity mukaan pelaamaan.">
+  <link rel="canonical" href="https://lakucraft.github.io/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="LakuCraft">
+  <meta property="og:title" content="LakuCraft — suomalainen Minecraft-palvelin">
+  <meta property="og:description" content="Tutustu LakuCraftin suomalaiseen Minecraft-yhteisöön ja liity mukaan pelaamaan.">
+  <meta property="og:url" content="https://lakucraft.github.io/">
+  <meta property="og:image" content="https://lakucraft.github.io/assets/server-icon.png">
+  <meta name="twitter:card" content="summary">
+  <title>LakuCraft — suomalainen Minecraft-palvelin</title>
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "LakuCraft",
+      "url": "https://lakucraft.github.io/",
+      "inLanguage": "fi"
+    }
+  </script>
+  <link rel="icon" type="image/png" href="assets/server-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght:wght@400;600;700;800&family=Russo+One&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="quut-inspired.css">
 </head>
 <body>
-  <header class="site-header">
-    <a class="brand" href="#top" aria-label="LakuCraft etusivu">
-      <span class="brand-mark">LC</span>
-      <span>LakuCraft</span>
+  <header class="topbar">
+    <a class="brand" href="index.html" aria-label="LakuCraft etusivu">
+      <img src="assets/server-icon.png" alt="" width="42" height="42">
+      <span>LAKU<span class="brand-light">CRAFT</span></span>
     </a>
-    <nav class="nav-links" aria-label="Päävalikko">
-      <a href="#about">Tietoa</a>
-      <a href="#join">Liity mukaan</a>
-      <a href="#rules">Säännöt</a>
+    <nav aria-label="Päänavigaatio">
+      <a href="index.html">Koti</a>
+      <a href="#pelimuodot">Pelimuodot</a>
+      <a href="yhteiso.html">Yhteisö</a>
+      <a class="nav-discord" href="https://discord.gg/cD8DBC7NC" target="_blank" rel="noopener noreferrer">Discord <span aria-hidden="true">↗</span></a>
+      <a href="info.html">Info</a>
+      <a href="saannot.html">Säännöt</a>
     </nav>
-    <a class="nav-button" href="#join">Liity</a>
   </header>
 
-  <main id="top">
-    <section class="hero">
-      <div class="hero-grid" aria-hidden="true"></div>
-      <div class="floating-block block-one" aria-hidden="true"></div>
-      <div class="floating-block block-two" aria-hidden="true"></div>
-
+  <main>
+    <section class="hero" id="alku">
+      <div class="hero-image" role="img" aria-label="Auringonlasku vuoristomaisemassa"></div>
+      <div class="hero-shade"></div>
       <div class="hero-content">
-        <p class="eyebrow"><span></span> Kotimainen Minecraft-yhteisö</p>
-        <h1>Rakenna.<br><em>Seikkaile.</em><br>Ole osa yhteisöä.</h1>
-        <p class="hero-text">LakuCraftissa jokainen rakentaja löytää paikkansa. Aloita oma seikkailusi ja tapa uusia kavereita.</p>
+        <img class="hero-logo" src="assets/server-icon.png" alt="" width="150" height="150">
+        <p class="eyebrow"><span class="eyebrow-dot"></span> SUOMALAINEN MINECRAFT-YHTEISÖ</p>
+        <h1>LakuCraft</h1>
+        <p class="hero-copy"><strong>Suomalaisen Minecraft-yhteisön puolella</strong><br>Hyppää mukaan pelaamaan ja rakenna tarinoita yhdessä muiden kanssa.</p>
         <div class="hero-actions">
-          <a class="button button-primary" href="#join">Liity yhteisöön <span>→</span></a>
-          <a class="button button-secondary" href="#about">Tutustu meihin</a>
+          <a class="button button-primary" href="liity.html">Liity pelaamaan <span aria-hidden="true">↗</span></a>
+          <a class="button button-ghost" href="https://discord.gg/cD8DBC7NC" target="_blank" rel="noopener noreferrer">Avaa Discord <span aria-hidden="true">↗</span></a>
         </div>
       </div>
-
-      <div class="hero-art" aria-label="Pixel-tyylinen LakuCraft-maailma">
-        <div class="sun"></div>
-        <div class="cloud cloud-one"></div>
-        <div class="cloud cloud-two"></div>
-        <div class="island">
-          <div class="tree tree-one"><i></i><b></b></div>
-          <div class="tree tree-two"><i></i><b></b></div>
-          <div class="house">
-            <div class="roof"></div>
-            <div class="wall"><span class="window"></span><span class="door"></span></div>
-          </div>
+      <div class="hero-caption"><span>LAKUCRAFT</span></div>
+      <div class="hero-server-address" aria-label="LakuCraftin palvelimen osoite">
+        <span class="hero-server-label">JAVA-IP</span>
+        <div class="hero-server-row">
+          <code id="server-address">Ladataan osoitetta…</code>
+          <button id="copy-address" type="button" disabled aria-label="Kopioi palvelimen osoite">Kopioi</button>
         </div>
+        <span class="visually-hidden" id="address-note">Palvelimen osoite ladataan.</span>
+      </div>
+      <div class="hero-server-address hero-server-address-bedrock" aria-label="LakuCraftin Bedrock-palvelimen osoite">
+        <span class="hero-server-label">BEDROCK-IP</span>
+        <div class="hero-server-row">
+          <code id="bedrock-address">Ladataan osoitetta…</code>
+        </div>
+        <span class="hero-server-port" id="bedrock-port">Portti päätetään myöhemmin</span>
       </div>
     </section>
 
-    <section class="features" id="about">
-      <article>
-        <span class="feature-number">01</span>
-        <div class="feature-icon">⌂</div>
-        <h2>Rakenna vapaasti</h2>
-        <p>Muuta unelmasi maailmaksi rakentamalla koteja, kaupunkeja ja upeita maamerkkejä.</p>
-      </article>
-      <article>
-        <span class="feature-number">02</span>
-        <div class="feature-icon">⚔</div>
-        <h2>Seikkaile yhdessä</h2>
-        <p>Lähde tutkimaan maailmaa kavereiden kanssa ja osallistu yhteisiin projekteihin.</p>
-      </article>
-      <article>
-        <span class="feature-number">03</span>
-        <div class="feature-icon">♥</div>
-        <h2>Hyvä yhteisö</h2>
-        <p>Ystävällinen ilmapiiri, toimivat säännöt ja yhteinen ilo pelaamisesta.</p>
-      </article>
+    <section class="gamemodes-section" id="pelimuodot" aria-labelledby="gamemodes-heading">
+      <div class="gamemodes-heading">
+        <p class="eyebrow">LAKUCRAFTIN PELIMUODOT</p>
+        <h2 id="gamemodes-heading">Valitse oma tapasi pelata.</h2>
+        <p>Löydä oma suosikkisi LakuCraftin pelimuodoista.</p>
+      </div>
+      <div class="gamemodes-grid">
+        <article class="gamemode-card">
+          <span>01</span>
+          <h3>Prison</h3>
+          <p>Etene vaihe vaiheelta ja tavoittele seuraavaa tasoa.</p>
+        </article>
+        <article class="gamemode-card">
+          <span>02</span>
+          <h3>PvP</h3>
+          <p>Haasta muut pelaajat ja testaa taitosi taistelussa.</p>
+        </article>
+        <article class="gamemode-card">
+          <span>03</span>
+          <h3>SMP</h3>
+          <p>Selviydy ja rakenna yhdessä muiden kanssa.</p>
+        </article>
+        <article class="gamemode-card">
+          <span>04</span>
+          <h3>Creative</h3>
+          <p>Toteuta rakennusideasi luovassa pelitilassa.</p>
+        </article>
+      </div>
     </section>
 
-    <section class="join-section" id="join">
-      <div>
-        <p class="eyebrow dark"><span></span> Liity mukaan</p>
-        <h2>Seikkailusi alkaa tästä.</h2>
+    <section class="rules-section" id="saannot">
+      <div class="rules-heading">
+        <p class="eyebrow eyebrow-dark">LAKUCRAFTIN PELISÄÄNNÖT</p>
+        <h2>Pidetään peli<br>mukavana kaikille.</h2>
+        <p>Säännöt koskevat kaikkia pelaajia. Jos huomaat ongelman, ota yhteyttä ylläpitoon Discordissa.</p>
       </div>
-      <div class="join-card">
-        <div>
-          <p class="join-label">Pelipalvelin</p>
-          <code id="server-address">Tulossa pian</code>
-        </div>
-        <button class="copy-button" id="copy-address" type="button" disabled>Kopioi</button>
+      <h3 class="rules-category-title">Minecraft-palvelimen säännöt</h3>
+      <div class="rules-grid">
+        <article class="rule-card"><span>01</span><div><h3>Pelaa reilusti</h3><p>Älä käytä palvelimella epäreiluja etuja.</p></div></article>
+        <article class="rule-card"><span>02</span><div><h3>Voicechat</h3><p>Voicechatissa ei saa soittaa musiikkia eikä käyttää voice changeria.</p></div></article>
+        <article class="rule-card"><span>03</span><div><h3>Ilmoita bugeista</h3><p>Älä hyväksikäytä bugeja. Ilmoita löytämistäsi bugeista aina ylläpidolle.</p></div></article>
+        <article class="rule-card"><span>04</span><div><h3>Älä lagita palvelinta</h3><p>Palvelimen tahallinen lagittaminen ei ole sallittua.</p></div></article>
+        <article class="rule-card"><span>05</span><div><h3>Kohtele muita hyvin</h3><p>Muiden pelaajien kiusaamisesta chatissa tai voicechatissa voidaan rangaista.</p></div></article>
+        <article class="rule-card"><span>06</span><div><h3>Pidä skinit asiallisina</h3><p>Epäasialliset skinit eivät ole sallittuja.</p></div></article>
+        <article class="rule-card"><span>07</span><div><h3>Älä kierrä rangaistusta</h3><p>Rangaistusta, kuten porttikieltoa, ei saa kiertää toisella käyttäjällä.</p></div></article>
+        <article class="rule-card"><span>08</span><div><h3>Rasistinen puhe ei ole sallittua</h3><p>Rasistisia sanoja ei saa käyttää Minecraft-chatissa eikä voicechatissa.</p></div></article>
+        <article class="rule-card"><span>09</span><div><h3>Älä mainosta muita palvelimia</h3><p>Muiden palvelimien mainostaminen ei ole sallittua.</p></div></article>
+        <article class="rule-card"><span>10</span><div><h3>Käytä maalaisjärkeä</h3><p>Toimi reilusti ja ota muut pelaajat huomioon.</p></div></article>
+        <article class="rule-card"><span>11</span><div><h3>Älä huijaa muita</h3><p>Toisia pelaajia ei saa huijata tai johtaa harhaan. Tämä on sallittua Prison- ja SMP-pelimuodoissa.</p></div></article>
       </div>
-      <a class="button discord-button" id="discord-link" href="#">Tule Discordiin <span>↗</span></a>
+      <h3 class="rules-category-title rules-category-discord">Discordin säännöt</h3>
+      <div class="rules-grid">
+        <article class="rule-card"><span>01</span><div><h3>Noudata Discordin sääntöjä</h3><p>Discordissa on noudatettava Discordin omia sääntöjä.</p></div></article>
+        <article class="rule-card"><span>02</span><div><h3>Älä mainosta</h3><p>Mainostaminen ei ole sallittua Discordissa.</p></div></article>
+        <article class="rule-card"><span>03</span><div><h3>Älä spämmää tai käytä rasistista puhetta</h3><p>Spämmäys ja rasistiset sanat eivät ole sallittuja tekstichatissa eivätkä voicechatissa.</p></div></article>
+        <article class="rule-card"><span>04</span><div><h3>Älä huijaa</h3><p>Huijaaminen eli scämmi ei ole sallittua Discordissa.</p></div></article>
+        <article class="rule-card"><span>05</span><div><h3>Käytä maalaisjärkeä</h3><p>Ole asiallinen ja huomioi muut yhteisön jäsenet.</p></div></article>
+      </div>
+      <p class="rules-note">Sääntörikkomuksiin puututaan ylläpidon toimesta.</p>
+      <a class="rules-discord-link" href="https://discord.com/channels/1528156730553532507/1528159563696836779" target="_blank" rel="noopener noreferrer">Avaa sääntökanava Discordissa <span aria-hidden="true">↗</span></a>
     </section>
 
-    <section class="rules" id="rules">
-      <h2>Hyvät säännöt.</h2>
-      <p>Kunnioita muita pelaajia, älä huijaa ja pidä yhteisön ilmapiiri ystävällisenä.</p>
+    <section class="partnership-section" id="yhteispalvelin">
+      <div class="partnership-content">
+        <p class="eyebrow eyebrow-dark">MAKSUTON PALVELIN LAKUCRAFTIIN</p>
+        <h2>Miten saat ilmaisen Minecraft-palvelimen LakuCraftiin?</h2>
+        <p class="partnership-intro">Haluatko saada Minecraft-palvelimen LakuCraftin yhteisöön? Näin haet:</p>
+        <ol class="partnership-steps">
+          <li><span>01</span><div><h3>Laita Susvanhukselle DM</h3><p>Kerro yksityisviestillä, että haluaisit ilmaisen Minecraft-palvelimen LakuCraftiin.</p></div></li>
+          <li><span>02</span><div><h3>Kuvaile palvelinta</h3><p>Kerro, millaisen palvelimen haluaisit ja mitä siellä pelattaisiin.</p></div></li>
+          <li><span>03</span><div><h3>Ylläpito arvioi hakemuksen</h3><p>LakuCraftin ylläpito katsoo, onko tällaiselle palvelimelle tarvetta.</p></div></li>
+        </ol>
+        <a class="button button-primary" href="https://discord.gg/cD8DBC7NC" target="_blank" rel="noopener noreferrer">Avaa Discord ja hae <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+
+    <section class="rank-info-section" id="arvot">
+      <div class="rank-info-card">
+        <p class="eyebrow eyebrow-dark">LAKUCRAFTIN ARVOT</p>
+        <h2>Miten saa arvoja?</h2>
+        <p>Peliaikaan perustuvat rankit avautuvat näillä peliaikarajoilla:</p>
+        <ul class="rank-tiers" aria-label="Rankit ja niiden peliaikarajat">
+          <li class="rank-tier"><h3>Laku</h3><p>Avautuu 10 pv peliajalla</p></li>
+          <li class="rank-tier rank-tier-locked"><span class="rank-lock" aria-label="Lukittu">🔒 Lukittu</span><h3>Lakupala</h3><p>Vaatii 30 pv peliaikaa</p></li>
+          <li class="rank-tier rank-tier-locked"><span class="rank-lock" aria-label="Lukittu">🔒 Lukittu</span><h3>Laku+</h3><p>Vaatii 45 pv peliaikaa</p></li>
+          <li class="rank-tier rank-tier-locked"><span class="rank-lock" aria-label="Lukittu">🔒 Lukittu</span><h3>LakuPala+</h3><p>Vaatii 60 pv peliaikaa</p></li>
+        </ul>
+        <p>Lukot ovat esittelymerkintöjä: sivu ei tarkista pelaajakohtaista peliaikaa. Rankit avataan pelipalvelimella vaatimusten täytyttyä. Jos rankki ei päivity, kysy apua LakuCraftin Discordista.</p>
+        <a class="button button-primary" href="https://discord.gg/cD8DBC7NC" target="_blank" rel="noopener noreferrer">Kysy Discordissa <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+
+    <section class="discord-banner">
+      <div><p class="eyebrow">LAKUCRAFTIN YHTEISÖ</p><h2>Jatketaan juttua Discordissa.</h2><p>Kysymykset ja pelikaverit löytyvät yhteisön Discordista.</p></div>
+      <a class="button button-primary" href="https://discord.gg/cD8DBC7NC" target="_blank" rel="noopener noreferrer">Liity Discordiin <span aria-hidden="true">↗</span></a>
     </section>
   </main>
 
-  <footer>
-    <a class="brand footer-brand" href="#top"><span class="brand-mark">LC</span><span>LakuCraft</span></a>
-    <p>© <span id="year"></span> LakuCraft</p>
+  <footer class="site-footer">
+    <div class="footer-layout">
+      <a class="footer-brand" href="#alku">LAKUCRAFT</a>
+      <nav class="footer-column" aria-label="Linkkejä">
+        <h2>Linkkejä</h2>
+        <a href="#arvot" title="Arvojen ja kaupan ajantasaiset tiedot Discordissa">Kauppa</a>
+        <a href="https://discord.gg/cD8DBC7NC" target="_blank" rel="noopener noreferrer">Discord <span aria-hidden="true">↗</span></a>
+        <a href="yhteiso.html#yllapito">Ylläpito</a>
+        <a href="https://discord.gg/cD8DBC7NC" target="_blank" rel="noopener noreferrer">Hae ylläpitoon <span aria-hidden="true">↗</span></a>
+        <a href="https://discord.gg/cD8DBC7NC" target="_blank" rel="noopener noreferrer">Rangaistuksen lievennys <span aria-hidden="true">↗</span></a>
+        <a href="#arvot">Miten saa arvoja?</a>
+      </nav>
+      <nav class="footer-column" aria-label="Oikeudelliset tiedot">
+        <h2>Oikeudelliset tiedot</h2>
+        <a href="saannot.html#kayttoehdot">Käyttöehdot</a>
+        <a href="saannot.html#tietosuoja">Tietosuojaseloste</a>
+      </nav>
+    </div>
+    <div class="footer-bottom"><span>© <span id="year"></span> LakuCraft. Kaikki oikeudet pidätetään.</span><span>Minecraft-yhteisö, jossa seikkailut syntyvät yhdessä.</span></div>
   </footer>
-
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="config.js"></script>
   <script src="script.js"></script>
 </body>
 </html>
