@@ -1,6 +1,6 @@
 # LakuCraftin verkkosivut
 
-Valmis staattinen sivusto GitHub Pagesiin. Sivusto toimii ilman build-työkaluja.
+Valmis staattinen sivusto GitHub Pagesissa. Sivusto toimii ilman build-työkaluja.
 
 ## Ennen julkaisua
 
