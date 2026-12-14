@@ -21,11 +21,13 @@ Valmis staattinen sivusto GitHub Pagesissa. Sivusto toimii ilman build-työkaluj
 
 Sivun voi esikatsella avaamalla `index.html` selaimessa.
 
-Äänestysnapit luetaan `config.js`-tiedostosta. Äänestys, kuvagalleria ja ylläpitotiimin esittely löytyvät `yhteiso.html`-sivulta. Palvelimen IP näytetään kopioitavana etusivun alakulmassa ja liittymissivun osoitekortissa; osoite tulee `config.js`-tiedoston `serverAddress`-asetuksesta. Liittymissivulla on myös ohje Simple Voice Chat -asiakasmodin lataamiseen.
+Äänestysnapit luetaan `config.js`-tiedostosta. Äänestys, kuvagalleria ja ylläpitotiimin esittely löytyvät `/yhteiso/`-sivulta. Palvelimen IP näytetään kopioitavana etusivun alakulmassa ja liittymissivun osoitekortissa; osoite tulee `config.js`-tiedoston `serverAddress`-asetuksesta. Liittymissivulla on myös ohje Simple Voice Chat -asiakasmodin lataamiseen.
 
-Palvelimen live-tila, IP-osoitteet ja usein kysytyt kysymykset löytyvät `info.html`-sivulta. Tiedot käyttävät `config.js`-tiedoston palvelinasetuksia.
+Palvelimen live-tila, IP-osoitteet ja usein kysytyt kysymykset löytyvät `/info/`-sivulta. Tiedot käyttävät `config.js`-tiedoston palvelinasetuksia.
 
-Sivuston tumma, sinisävyinen ulkoasu määritellään `quut-inspired.css`-tiedostossa. Etusivulla ei näytetä pelimuotoja, äänestystä, galleriaa tai ylläpitotiimiä. Yhteisösisältö löytyy `yhteiso.html`-sivulta ja tarkemmat liittymisohjeet `liity.html`-sivulta.
+Sivuston tumma, sinisävyinen ulkoasu määritellään `quut-inspired.css`-tiedostossa. Etusivulla ei näytetä pelimuotoja, äänestystä, galleriaa tai ylläpitotiimiä. Yhteisösisältö löytyy `/yhteiso/`-sivulta ja tarkemmat liittymisohjeet `/liity/`-sivulta.
+
+Sivujen osoitteet eivät tarvitse `.html`-päätettä: `/info/`, `/liity/`, `/yhteiso/` ja `/säännöt/`. Vanhoista `.html`-osoitteista ohjataan uusiin osoitteisiin.
 
 Sivuston oma osoite on `https://lakucraft.github.io/`; Minecraft-palvelimen osoite säilyy erillisenä `LakuCraft.coldmc.lol`-osoitteena. Hakukoneita varten sivustolla on `robots.txt`, `sitemap.xml`, sivukohtaiset metatiedot ja etusivun rakenteinen WebSite-tieto. Sivuston voi lisätä Google Search Consoleen indeksointipyynnön nopeuttamiseksi; hakutuloksiin pääsyä tai sijoitusta ei voi taata.
 
