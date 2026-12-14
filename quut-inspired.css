@@ -397,7 +397,7 @@ a:focus-visible, button:focus-visible { outline: 3px solid #69caff; outline-offs
 
 .footer-layout {
   display: grid;
-  grid-template-columns: minmax(0, 1.5fr) minmax(180px, .75fr) minmax(180px, .75fr);
+  grid-template-columns: minmax(0, 1.5fr) repeat(auto-fit, minmax(180px, .75fr));
   gap: 42px;
   width: min(1200px, 100%);
   margin: 0 auto;
