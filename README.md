@@ -29,4 +29,4 @@ Sivuston tumma, sinisävyinen ulkoasu määritellään `quut-inspired.css`-tiedo
 
 Sivuston oma osoite on `https://lakucraft.github.io/`; Minecraft-palvelimen osoite säilyy erillisenä `LakuCraft.coldmc.lol`-osoitteena. Hakukoneita varten sivustolla on `robots.txt`, `sitemap.xml`, sivukohtaiset metatiedot ja etusivun rakenteinen WebSite-tieto. Sivuston voi lisätä Google Search Consoleen indeksointipyynnön nopeuttamiseksi; hakutuloksiin pääsyä tai sijoitusta ei voi taata.
 
-Kaikilla sivuilla on yhteinen alatunniste. Kauppa- ja arvo-ohjeet, ylläpitohakemus sekä rangaistuksen lievennyspyyntö ohjaavat tällä hetkellä Discordiin, koska erillisiä verkkokaupan ja hakemusten osoitteita ei ole asetettu. Arvojen ajantasaiset tiedot löytyvät etusivun "Miten saa arvoja?" -osiosta. Käyttöehdot ja tietosuojaseloste ovat sääntösivun alaosassa.
+Kaikilla sivuilla on yhteinen alatunniste. Arvo-ohjeet, ylläpitohakemus sekä rangaistuksen lievennyspyyntö ohjaavat tällä hetkellä Discordiin. Arvojen ajantasaiset tiedot löytyvät etusivun "Miten saa arvoja?" -osiosta. Käyttöehdot ja tietosuojaseloste ovat sääntösivun alaosassa.
